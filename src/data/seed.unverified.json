@@ -1,0 +1,52 @@
+{
+  "_meta": {
+    "warning": "[Unverified] Estos datos NO provienen del checklist oficial Panini. Son inferencias estructurales basadas en patrones de álbumes anteriores (Qatar 2022, Russia 2018). Reemplazar tan pronto Panini publique el checklist oficial.",
+    "source": "structural-inference",
+    "patternsUsedFrom": ["Panini FIFA World Cup Qatar 2022", "Panini FIFA World Cup Russia 2018"]
+  },
+  "intro_slot_template": [
+    { "slot": 0, "category": "intro", "guess": "Portada / Cover" },
+    { "slot": 1, "category": "intro", "guess": "Logo Panini" },
+    { "slot": 2, "category": "intro", "guess": "Logo FIFA" },
+    { "slot": 3, "category": "intro", "guess": "Trofeo 1/2" },
+    { "slot": 4, "category": "intro", "guess": "Trofeo 2/2" },
+    { "slot": 5, "category": "intro", "guess": "Mascota 1/2" },
+    { "slot": 6, "category": "intro", "guess": "Mascota 2/2" },
+    { "slot": 7, "category": "intro", "guess": "Logo del Torneo 1/2" },
+    { "slot": 8, "category": "intro", "guess": "Logo del Torneo 2/2" },
+    { "slot": 9, "category": "intro", "guess": "Balón Oficial" },
+    { "slot": 10, "category": "calendar", "guess": "Calendario / Match Schedule" },
+    { "slot": 11, "category": "stadium", "guess": "Estadio (Host venue)" },
+    { "slot": 12, "category": "stadium", "guess": "Estadio (Host venue)" },
+    { "slot": 13, "category": "stadium", "guess": "Estadio (Host venue)" },
+    { "slot": 14, "category": "stadium", "guess": "Estadio (Host venue)" },
+    { "slot": 15, "category": "stadium", "guess": "Estadio (Host venue)" },
+    { "slot": 16, "category": "stadium", "guess": "Estadio (Host venue)" },
+    { "slot": 17, "category": "stadium", "guess": "Estadio (Host venue)" },
+    { "slot": 18, "category": "stadium", "guess": "Estadio (Host venue)" },
+    { "slot": 19, "category": "stadium", "guess": "Estadio (Host venue)" }
+  ],
+  "team_slot_template": [
+    { "slot": 1, "category": "badge", "guess": "Escudo (Foil)" },
+    { "slot": 2, "category": "player", "guess": "Jugador 1" },
+    { "slot": 3, "category": "player", "guess": "Jugador 2" },
+    { "slot": 4, "category": "player", "guess": "Jugador 3" },
+    { "slot": 5, "category": "player", "guess": "Jugador 4" },
+    { "slot": 6, "category": "player", "guess": "Jugador 5" },
+    { "slot": 7, "category": "player", "guess": "Jugador 6" },
+    { "slot": 8, "category": "player", "guess": "Jugador 7" },
+    { "slot": 9, "category": "player", "guess": "Jugador 8" },
+    { "slot": 10, "category": "player", "guess": "Jugador 9" },
+    { "slot": 11, "category": "player", "guess": "Jugador 10" },
+    { "slot": 12, "category": "player", "guess": "Jugador 11" },
+    { "slot": 13, "category": "team-photo", "guess": "Figurita del Equipo" },
+    { "slot": 14, "category": "player", "guess": "Jugador 12" },
+    { "slot": 15, "category": "player", "guess": "Jugador 13" },
+    { "slot": 16, "category": "player", "guess": "Jugador 14" },
+    { "slot": 17, "category": "player", "guess": "Jugador 15" },
+    { "slot": 18, "category": "player", "guess": "Jugador 16" },
+    { "slot": 19, "category": "player", "guess": "Jugador 17" },
+    { "slot": 20, "category": "player", "guess": "Jugador 18" }
+  ],
+  "extras_note": "[Unverified] No existe checklist publicado de stickers Coca-Cola u otros promos para WC26 al cierre de esta plantilla. Sección Extras se deja vacía y editable."
+}

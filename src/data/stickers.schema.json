@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/wc26-stickers.json",
+  "title": "Panini WC26 Sticker Dataset",
+  "type": "object",
+  "required": ["album", "sections", "groups", "teams", "stickers"],
+  "properties": {
+    "album": {
+      "type": "object",
+      "required": ["name", "totalStickers", "publisher"],
+      "properties": {
+        "name": { "type": "string" },
+        "publisher": { "type": "string" },
+        "totalStickers": { "type": "integer", "minimum": 1 },
+        "totalPages": { "type": "integer" },
+        "verified": { "type": "boolean" },
+        "source": { "type": "string", "enum": ["official", "secondary", "structural-inference"] }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "expectedCount"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "expectedCount": { "type": "integer" },
+          "verified": { "type": "boolean" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "teams"],
+        "properties": {
+          "id": { "type": "string" },
+          "teams": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "teams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "name", "group"],
+        "properties": {
+          "code": { "type": "string", "minLength": 2, "maxLength": 4 },
+          "name": { "type": "string" },
+          "group": { "type": "string" },
+          "verified": { "type": "boolean" }
+        }
+      }
+    },
+    "stickers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "displayCode", "title", "section", "category", "verified", "sourceType"],
+        "properties": {
+          "id": { "type": "string" },
+          "displayCode": { "type": "string" },
+          "title": { "type": "string" },
+          "team": { "type": ["string", "null"] },
+          "section": { "type": "string" },
+          "category": {
+            "type": "string",
+            "enum": [
+              "player",
+              "team-photo",
+              "badge",
+              "stadium",
+              "history",
+              "calendar",
+              "extra",
+              "promo",
+              "intro",
+              "unknown"
+            ]
+          },
+          "verified": { "type": "boolean" },
+          "sourceType": {
+            "type": "string",
+            "enum": ["official", "secondary", "structural-inference"]
+          },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

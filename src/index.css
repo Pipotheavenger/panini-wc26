@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Theme CSS variables ──────────────────────── */
+:root {
+  --grad-from: #C8A050;
+  --grad-to:   #E0C070;
+  --ink:       #1C1208;
+  color-scheme: light;
+}
+
+.dark {
+  --grad-from: #aeff00;
+  --grad-to:   #10b981;
+  --ink:       #F0F0E8;
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: theme('fontFamily.body');
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overscroll-behavior-y: none;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ── Scrollbars ────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-thumb {
+  background: rgba(28,18,8,0.18);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-track { background: transparent; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ── Gradient progress bar ─────────────────────── */
+.grad-bar {
+  background: linear-gradient(to right, var(--grad-from), var(--grad-to));
+}
+
+/* ── Stamp card: solid border + offset shadow ──── */
+.stamp-card {
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 0 var(--ink);
+}
+
+.dark .stamp-card {
+  border-color: rgba(255,255,255,0.18);
+  box-shadow: 3px 3px 0 0 rgba(255,255,255,0.10);
+}
+
+/* ── Stamp card sm ─────────────────────────────── */
+.stamp-card-sm {
+  border: 1.5px solid var(--ink);
+  box-shadow: 2px 2px 0 0 var(--ink);
+}
+
+.dark .stamp-card-sm {
+  border-color: rgba(255,255,255,0.15);
+  box-shadow: 2px 2px 0 0 rgba(255,255,255,0.08);
+}
+
+/* ── Polaroid tilt classes ─────────────────────── */
+.tilt-left  { transform: rotate(-2.5deg); }
+.tilt-right { transform: rotate(2deg); }
+.tilt-none  { transform: rotate(0deg); }
+
+/* ── Celebration overlay keyframes ─────────────── */
+@keyframes celebBackdrop {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes celebEnter {
+  0%   { opacity: 0; transform: scale(0.25) rotate(-10deg); }
+  55%  { transform: scale(1.07) rotate(2.5deg); }
+  75%  { transform: scale(0.96) rotate(-1deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+@keyframes trophyIn {
+  0%   { opacity: 0; transform: scale(0) rotate(-30deg) translateY(30px); }
+  35%  { transform: scale(1.55) rotate(18deg) translateY(-10px); }
+  60%  { transform: scale(0.82) rotate(-8deg) translateY(4px); }
+  80%  { transform: scale(1.12) rotate(4deg) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg) translateY(0); }
+}
+
+@keyframes textPop {
+  0%   { opacity: 0; transform: scale(0.2) skewX(8deg); }
+  55%  { transform: scale(1.1) skewX(-2deg); }
+  80%  { transform: scale(0.96) skewX(1deg); }
+  100% { opacity: 1; transform: scale(1) skewX(0deg); }
+}
+
+@keyframes fadeInUp {
+  0%   { opacity: 0; transform: translateY(18px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes glowPulse {
+  0%, 100% { opacity: 0.7; transform: translate(-50%,-50%) scale(1); }
+  50%       { opacity: 1;   transform: translate(-50%,-50%) scale(1.15); }
+}
+
+@keyframes neonPulse {
+  0%, 100% { box-shadow: 0 0 28px rgba(174,255,0,0.55), 0 4px 18px rgba(0,0,0,0.45); }
+  50%       { box-shadow: 0 0 55px rgba(174,255,0,0.95), 0 0 90px rgba(174,255,0,0.35), 0 4px 18px rgba(0,0,0,0.45); }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.vercel
+.env
+.env.local
+.env.*.local
+Final_repes.json
+.DS_Store
+Thumbs.db

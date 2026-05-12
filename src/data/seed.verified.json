@@ -1,0 +1,106 @@
+{
+  "album": {
+    "name": "FIFA World Cup 2026™ Official Sticker Collection",
+    "publisher": "Panini",
+    "totalStickers": 980,
+    "totalPages": 112,
+    "verified": true,
+    "source": "official",
+    "specialFoilStickers": 68,
+    "notes": [
+      "Datos confirmados por Panini Store (paninistore.com) y comunicados oficiales.",
+      "Pendiente: checklist nominal completa con códigos individuales por sticker."
+    ]
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introducción y Especiales",
+      "expectedCount": 20,
+      "verified": false,
+      "note": "Slots reservados para logo Panini, FIFA, trofeo, mascota, balón oficial, estadios y página de calendario. Composición exacta pendiente del checklist oficial Panini."
+    },
+    {
+      "id": "teams",
+      "title": "Selecciones",
+      "expectedCount": 960,
+      "verified": true,
+      "note": "48 selecciones × 20 stickers (1 escudo + 1 team photo + 18 jugadores). Confirmado oficialmente."
+    }
+  ],
+  "groups": [
+    { "id": "A", "teams": ["MEX", "RSA", "KOR", "CZE"] },
+    { "id": "B", "teams": ["CAN", "BIH", "QAT", "SUI"] },
+    { "id": "C", "teams": ["BRA", "MAR", "HAI", "SCO"] },
+    { "id": "D", "teams": ["USA", "PAR", "AUS", "TUR"] },
+    { "id": "E", "teams": ["GER", "CUW", "CIV", "ECU"] },
+    { "id": "F", "teams": ["NED", "JPN", "SWE", "TUN"] },
+    { "id": "G", "teams": ["BEL", "EGY", "IRN", "NZL"] },
+    { "id": "H", "teams": ["ESP", "CPV", "KSA", "URU"] },
+    { "id": "I", "teams": ["FRA", "SEN", "IRQ", "NOR"] },
+    { "id": "J", "teams": ["ARG", "ALG", "AUT", "JOR"] },
+    { "id": "K", "teams": ["POR", "COD", "UZB", "COL"] },
+    { "id": "L", "teams": ["ENG", "CRO", "GHA", "PAN"] }
+  ],
+  "teams": [
+    { "code": "MEX", "name": "México", "group": "A", "verified": true },
+    { "code": "RSA", "name": "Sudáfrica", "group": "A", "verified": true },
+    { "code": "KOR", "name": "Corea del Sur", "group": "A", "verified": true },
+    { "code": "CZE", "name": "República Checa", "group": "A", "verified": true },
+
+    { "code": "CAN", "name": "Canadá", "group": "B", "verified": true },
+    { "code": "BIH", "name": "Bosnia y Herzegovina", "group": "B", "verified": true },
+    { "code": "QAT", "name": "Catar", "group": "B", "verified": true },
+    { "code": "SUI", "name": "Suiza", "group": "B", "verified": true },
+
+    { "code": "BRA", "name": "Brasil", "group": "C", "verified": true },
+    { "code": "MAR", "name": "Marruecos", "group": "C", "verified": true },
+    { "code": "HAI", "name": "Haití", "group": "C", "verified": true },
+    { "code": "SCO", "name": "Escocia", "group": "C", "verified": true },
+
+    { "code": "USA", "name": "Estados Unidos", "group": "D", "verified": true },
+    { "code": "PAR", "name": "Paraguay", "group": "D", "verified": true },
+    { "code": "AUS", "name": "Australia", "group": "D", "verified": true },
+    { "code": "TUR", "name": "Turquía", "group": "D", "verified": true },
+
+    { "code": "GER", "name": "Alemania", "group": "E", "verified": true },
+    { "code": "CUW", "name": "Curazao", "group": "E", "verified": true },
+    { "code": "CIV", "name": "Costa de Marfil", "group": "E", "verified": true },
+    { "code": "ECU", "name": "Ecuador", "group": "E", "verified": true },
+
+    { "code": "NED", "name": "Países Bajos", "group": "F", "verified": true },
+    { "code": "JPN", "name": "Japón", "group": "F", "verified": true },
+    { "code": "SWE", "name": "Suecia", "group": "F", "verified": true },
+    { "code": "TUN", "name": "Túnez", "group": "F", "verified": true },
+
+    { "code": "BEL", "name": "Bélgica", "group": "G", "verified": true },
+    { "code": "EGY", "name": "Egipto", "group": "G", "verified": true },
+    { "code": "IRN", "name": "Irán", "group": "G", "verified": true },
+    { "code": "NZL", "name": "Nueva Zelanda", "group": "G", "verified": true },
+
+    { "code": "ESP", "name": "España", "group": "H", "verified": true },
+    { "code": "CPV", "name": "Cabo Verde", "group": "H", "verified": true },
+    { "code": "KSA", "name": "Arabia Saudita", "group": "H", "verified": true },
+    { "code": "URU", "name": "Uruguay", "group": "H", "verified": true },
+
+    { "code": "FRA", "name": "Francia", "group": "I", "verified": true },
+    { "code": "SEN", "name": "Senegal", "group": "I", "verified": true },
+    { "code": "IRQ", "name": "Iraq", "group": "I", "verified": true },
+    { "code": "NOR", "name": "Noruega", "group": "I", "verified": true },
+
+    { "code": "ARG", "name": "Argentina", "group": "J", "verified": true },
+    { "code": "ALG", "name": "Argelia", "group": "J", "verified": true },
+    { "code": "AUT", "name": "Austria", "group": "J", "verified": true },
+    { "code": "JOR", "name": "Jordania", "group": "J", "verified": true },
+
+    { "code": "POR", "name": "Portugal", "group": "K", "verified": true },
+    { "code": "COD", "name": "RD del Congo", "group": "K", "verified": true },
+    { "code": "UZB", "name": "Uzbekistán", "group": "K", "verified": true },
+    { "code": "COL", "name": "Colombia", "group": "K", "verified": true },
+
+    { "code": "ENG", "name": "Inglaterra", "group": "L", "verified": true },
+    { "code": "CRO", "name": "Croacia", "group": "L", "verified": true },
+    { "code": "GHA", "name": "Ghana", "group": "L", "verified": true },
+    { "code": "PAN", "name": "Panamá", "group": "L", "verified": true }
+  ]
+}
